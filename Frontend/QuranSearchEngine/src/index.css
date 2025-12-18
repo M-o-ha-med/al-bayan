@@ -1,0 +1,18 @@
+@font-face {
+    font-family: Uthmani-Hafs;
+    font-style: normal;
+    src: url("../src/assets/fonts/Hafs.ttf");
+} 
+
+@font-face {
+    font-family: Palatino;
+    src: url("../src/assets/fonts/palr45w.ttf");
+}
+
+@import "tailwindcss";
+
+
+@theme{
+    --font-uthmani: Uthmani-Hafs, "sans-serif";
+    --font-palatino : Palatino, "sans-serif";
+}
